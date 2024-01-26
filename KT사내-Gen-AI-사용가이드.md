@@ -163,7 +163,7 @@ Entry (1개월), Basic (3개월), Special (6개월) 신청하신 등급에따라
 <br />
 <strong>■</strong>&nbsp;&nbsp; &nbsp;<strong>KT GenieDeveloper란 무엇인가요?</strong> (KT GenieLabs &gt; KT GenieDeveloper)<br />
 Voice AI(음성) , NLP AI (자연어처리), Vision AI(이미지,영상처리),Industry AI(산업용), Network AI(운용관련)를 API로 서비스 합니다. AI 모델 및 솔루션을 개발하기 위한 API, Data, Developer Console 메뉴들이 있으며 직관적인 콘텐츠 조회/사용이 가능합니다.&nbsp;<br />
-1)&nbsp;&nbsp; &nbsp;<a href="https://genielabs.ai/developer/main">KT GenieDeveloper</a><br />
+<strong>1)&nbsp;&nbsp; &nbsp;<a href="https://genielabs.ai/developer/main">KT GenieDeveloper</a></strong><br />
 <strong>2)&nbsp;&nbsp; &nbsp;주요기능</strong>&nbsp;<br />
 -&nbsp;&nbsp; &nbsp;<a href="https://genielabs.ai/developer/api">API</a>: &nbsp;API 신청 및 개발을 통한 활용이 가능합니다.<br />
 -&nbsp; &nbsp; <a href="https://genielabs.ai/developer/data/explore">Data</a> : KT 프로젝트로부터 수집한 다양한 AI 데이터를 제공합니다.<br />
