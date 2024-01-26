@@ -27,12 +27,10 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 |[**KT 믿:음 Studio**](https://midm.kt.com/account?returnPath=studio)|. 믿:음 B2B용 개발/상용 플랫폼|. 믿:음 7B|. 개발된 AI 솔루션 상용화 배포|. TBD (별도문의)|[genielabs@kt.com](mailto:genielabs@kt.com)|
 
 **대화형 AI 사용해보기**  
+**[1) KT 믿:음 Gen.AIDU portal](#-■-kt-믿음-genaidu-portal이란-무엇인가요)** : 사용 가능 모델 GPT3.5 / GPT 4.0 /Bard /Imagen  
+**2) KT 믿:음 Playground** : </strong>사용 가능 모델 7B- MTFT 모델   
 
-(#kt-믿음-genaidu-portal이란-무엇인가요)
-**KT 믿:음 Gen.AIDU portal </strong>**: 사용 가능 모델 GPT3.5 / GPT 4.0 /Bard /Imagen  
-**KT 믿:음 Playground** : </strong>사용 가능 모델 7B- MTFT 모델<br/> <br/>   
-
-**■ KT 믿:음 Gen.AIDU portal이란 무엇인가요?**  
+# ■ KT 믿:음 Gen.AIDU portal이란 무엇인가요?  
 KT 임직원 전용 Chat GPT 및 Chat PDF 같은 생성형 AI 대화 인터페이스로 기업/개인 정보가 외부로 유출될 위험이 없는 안전한 생성형 AI 대화 인터페이스입니다.  
 **1) [KT 믿:음 Gen.AIDU portal](https://genai.kt.co.kr/gen-ai/new)**  
 **2) 주요기능**  
