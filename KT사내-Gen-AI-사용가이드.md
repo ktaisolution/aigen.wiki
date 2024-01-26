@@ -15,7 +15,7 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 |플랫폼|설명|모델 종류|활용|비고/운영정책|문의 / 연락처|
 |:---|:---|:---|:---|:---|:---|
 |**KT GenieLabs > Playground**|. 대화형|. 7B-MTFT 모델|. KT 믿:음 체험 및 사용|. 4월 오픈예정|[FAQ](https://genielabs.ai/board/list?boardSeq=13)<br/>[genielabs@kt.com](mailto:genielabs@kt.com)|
-|[**KT Gen.AIDU portal**](https://genai.kt.co.kr/gen-ai/new)|. 대화형 AI<br/>. KT임직원 전용<br/>. 타사의 Gen.AI 모델을 사용해 볼 수 있는 포털|. GPT3.5<br/>. GPT4.0, Bard<br/>, Imagen (3종 오픈예정)|. 멀티LLM기본대화<br/>. 이미지생성 PDF 임베딩 기반 QA|. KT사내망에서 사용가능|[Q&A](https://aidu.kt.co.kr/board/faq/list/)|  
+|[**KT Gen.AIDU portal**](https://genai.kt.co.kr/gen-ai/new)|. 대화형 AI<br/>. KT임직원 전용<br/>. 타사의 Gen.AI 모델을 사용해 볼 수 있는 포털|. GPT3.5<br/>. GPT4.0, Bard<br/>.# #  Imagen (3종 오픈예정)|. 멀티LLM기본대화<br/>. 이미지생성 PDF 임베딩 기반 QA|. KT사내망에서 사용가능|[Q&A](https://aidu.kt.co.kr/board/faq/list/)|  
 
 **2) 개발용 플랫폼 4종** 
 
@@ -27,6 +27,8 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 |[**KT 믿:음 Studio**](https://midm.kt.com/account?returnPath=studio)|. 믿:음 B2B용 개발/상용 플랫폼|. 믿:음 7B|. 개발된 AI 솔루션 상용화 배포|. TBD (별도문의)|[genielabs@kt.com](mailto:genielabs@kt.com)|
 
 **대화형 AI 사용해보기**  
+
+(#kt-믿음-genaidu-portal이란-무엇인가요)
 **KT 믿:음 Gen.AIDU portal </strong>**: 사용 가능 모델 GPT3.5 / GPT 4.0 /Bard /Imagen  
 **KT 믿:음 Playground** : </strong>사용 가능 모델 7B- MTFT 모델<br/> <br/>   
 
