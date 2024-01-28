@@ -1,6 +1,6 @@
 **KT사내 Gen AI 사용가이드**
 
-**1. 개요** 
+**1. 개요**   
 KT사내 임직원의 Generative AI의 쉽고 빠른 사용 및 활용도를 높이기 위해, KT 초거대AI 믿:음을 포함한 다양한 KT AI 솔루션 및 서비스의 사용가이드와 고려할 사항을 제공합니다  
 **2. 기술 소개**  
 **■ 초거대 AI(Large AI)란 무엇인가요?**  
@@ -41,8 +41,8 @@ KT 임직원 전용 Chat GPT 및 Chat PDF 같은 생성형 AI 대화 인터페�
 **3) 특징**    
 
 - 보안성  
-Gen.AIDU portal은 임직원 전용 생성형 AI 대화 인터페이스로 기업의 개인 정보를 보호하기 위해 외부로 유출되지 않는 안정한 환경을 구축하고 있습니다.  
-- 사용자 친화적 인터페이스  
+Gen.AIDU portal은 임직원 전용 생성형 AI 대화 인터페이스로 기업의 개인 정보를 보호하기 위해 외부로 유출되지 않는 안정한 환경을 구축하고 있습니다.   
+- 사용자 친화적 인터페이스      
 Chat-GPT, Chat-PDF 와 같이, 생성형AI를 활용하던 기존의 친숙한 방식으로 업무에 활용할 수 있도록 사용자에게 익숙한 UIUX를 제공하고 있습니다.  
 - Multi GPT   
 GPT4.0, GPT3.5, VertextAI와 같은 다양한 생성형 AI LLM 모델을 제공하여 사용자들이 다양한 옵션 중에서 선택할 수 있도록 하였습니다. 이를 통해 실제 대화, 문서 생성 및 다른 자연어 처리 작업에 맞는 최적의 AI 모델을 사용할 수 있습니다.   
@@ -78,7 +78,7 @@ Azure OpenAI 의 text-embedding-ada-002 기반으로 PDF 문서를 임베딩 하
 
 - 보안성  
 발급되는 키는 Gen.AIDU Studio에서만 사용 가능합니다. Local PC 또는 외부 접속은 허용되지 않습니다. 또한, PDF 임베딩의 경우에도 원본 문서는 Gen.AIDU Studio 내에서만 보관됩니다.  
-- 사용자 친화적 인터페이스 
+- 사용자 친화적 인터페이스   
 AIDU를 통해 개발했던 사용자 경험을 유지하기 위해 동일한 Jupyter Notebook IDE를 제공합니다. AzureChatOpenAI, OpenAIEmbeddings, openai, LLMChain, PromptTemplate 등 생성형AI 활용 개발을 위한 다양한 라이브러리가 내장되어 별도 설치 없이 사용하실 수 있습니다.
   
 **4) 안내**  
@@ -108,7 +108,8 @@ Word cloud Word cloud Word cloud Word cloud 분포, 클래스별 데이터 분�
 학습결과에 대한 평가 비교 시각화 도구 제공합니다.  
 - 서비스배포   
 학습된 모델을 서비스배포 외부연동까지 추가 절차 없이 진행합니다.  
-**3) [사용 가이드](https://github.com/ktgenielabs/guide/wiki/LETS%20%EA%B0%80%EC%9D%B4%EB%93%9C)**  
+  
+**3) [사용 가이드](https://github.com/ktgenielabs/guide/wiki/LETS%20%EA%B0%80%EC%9D%B4%EB%93%9C)**<br/><br/>  
 
 **5. 서비스 상용 배포하기**  
 **■ [KT 믿:음 이용신청](D:\AI솔루션기획팀_2024\01.사내 genai 사용가이드\KT 믿:음 이용신청)**  
