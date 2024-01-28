@@ -28,13 +28,13 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 
 **대화형 AI 사용해보기**  
 **1) [KT 믿:음 Gen.AIDU portal](#■-kt-믿음-genaidu-portal이란-무엇인가요)** : 사용 가능 모델 GPT3.5 / GPT 4.0 /Bard /Imagen  
-**2) [KT 믿:음 Playground](#■-KT-믿음-playground란-무엇인가요)** : </strong>사용 가능 모델 7B- MTFT 모델   
+**2) [KT 믿:음 Playground](#■-KT-믿음-playground란-무엇인가요)** : </strong>사용 가능 모델 7B- MTFT 모델<br/><br/>  
 
 #### ■ KT 믿:음 Gen.AIDU portal이란 무엇인가요?  
 KT 임직원 전용 Chat GPT 및 Chat PDF 같은 생성형 AI 대화 인터페이스로 기업/개인 정보가 외부로 유출될 위험이 없는 안전한 생성형 AI 대화 인터페이스입니다.  
 **1) [KT 믿:음 Gen.AIDU portal](https://genai.kt.co.kr/gen-ai/new)**  
 **2) 주요기능**  
-- 사내 업무를 위한 다양한 질문에 신속하고 정확하게 답변합니다.    
+- 사내 업무를 위한 다양한 질문에 신속하고 정확하게 답변합니다.     
 - 빠른 속도로 다양한 이미지를 직접 만들 수 있습니다.      
 - PDF 문서의 내용을 검색하고 PDF 문서를 조직내 공유할 수 있습니다. 
  
@@ -61,11 +61,11 @@ Kate에서 사용하는 사번/비번을 입력하세요.
 Playground는 KT 초거대 AI 믿:음을 사용해보고, 모델 개선에 대한 피드백을 받는 공간으로 2024년 4월 오픈 예정입니다. 조금만 기다려주세요.<br/> <br/>   
  
 **4. 직접 AI 개발하기**   
-**1)  Gen.AIDU Labs**: 사용 가능 모델 GPT3.5     
-**2)  KT GenieDeveloper**: 사용 가능 모델 AI API    
-**3)  KT 믿:음 LETS**: 사용 가능 모델 믿:음 + 파인튜닝<br/><br/>           
+**1)  [Gen.AIDU Labs](#■-kt-믿음-genaidu-labs란-무엇인가요)** : 사용 가능 모델 GPT3.5       
+**2)  [KT GenieDeveloper](#■-kt-geniedeveloper란-무엇인가요)**: 사용 가능 모델 AI API      
+**3)  [KT 믿:음 LETS](#■-kt-믿음-lets란-무엇인가요)**: 사용 가능 모델 믿:음 + 파인튜닝<br/><br/>           
 
-**■ KT 믿:음 Gen.AIDU Labs란 무엇인가요?**  
+#### ■ KT 믿:음 Gen.AIDU Labs란 무엇인가요?    
 KT 임직원 전용 Multi LLM 개발도구로 기업/개인 정보가 외부로 유출되거나 모델학습에 재활용될 위험이 없는 안전한 생성형 AI 개발 환경입니다. AIDU 사이트에 접속하여 Gen.AIDU Labs 프로젝트 그룹을 선택하여 사용합니다. (*승인 등록된 프로젝트 그룹 멤버만 접속 가능합니다.)    
 **1) [KT 믿:음 Gen.AIDU Labs](https://kt-aoai-apim.developer.azure-api.net/)**    
 **2) 주요기능**    
@@ -82,22 +82,22 @@ Azure OpenAI 의 text-embedding-ada-002 기반으로 PDF 문서를 임베딩 하
 AIDU를 통해 개발했던 사용자 경험을 유지하기 위해 동일한 Jupyter Notebook IDE를 제공합니다. AzureChatOpenAI, OpenAIEmbeddings, openai, LLMChain, PromptTemplate 등 생성형AI 활용 개발을 위한 다양한 라이브러리가 내장되어 별도 설치 없이 사용하실 수 있습니다.
   
 **4) 안내**  
-
 Gen AI 사무국에 신청한 상품등급에 따라 키의 사용 기간이 제한됩니다.  
 Entry (1개월), Basic (3개월), Special (6개월) 신청하신 등급에따라GEN.AIDU Labs에서만사용하실키가발급/유지됩니다. 기간만료시 재신청하세요.  
 (to GEN.AI사무국: [genai@kt.com](mailto:genai@kt.com))  
-**5) 사용 가이드**  
-■KT GenieDeveloper란 무엇인가요? (KT GenieLabs > KT GenieDeveloper)  
+**5) 사용 가이드**<br/><br/>
+
+#### ■ KT GenieDeveloper란 무엇인가요? (KT GenieLabs > KT GenieDeveloper)  
 Voice AI(음성) , NLP AI (자연어처리), Vision AI(이미지,영상처리),Industry AI(산업용), Network AI(운용관련)를 API로 서비스 합니다. AI 모델 및 솔루션을 개발하기 위한 API, Data, Developer Console 메뉴들이 있으며 직관적인 콘텐츠 조회/사용이 가능합니다.  
 **1) [KT GenieDeveloper](https://genielabs.ai/developer/main)**  
 **2) 주요기능**  
-- [API](https://genielabs.ai/developer/api): 신청 및 개발을 통한 활용이 가능합니다.  
+- [API](https://genielabs.ai/developer/api) : 신청 및 개발을 통한 활용이 가능합니다.  
 - [Data](https://genielabs.ai/developer/data/explore) : KT 프로젝트로부터 수집한 다양한 AI 데이터를 제공합니다.  
 - [Developer Console](https://genielabs.ai/developer/console/dashboard) : API 등록 및 발급 받은 Key 현황을 한눈에 확인할 수 있습니다.  
   
-**3) [AI API 공통 개발가이드](https://github.com/ktgenielabs/guide/wiki#ai-api-%EA%B3%B5%ED%86%B5-%EA%B0%80%EC%9D%B4%EB%93%9C)**  
+**3) [AI API 공통 개발가이드](https://github.com/ktgenielabs/guide/wiki#ai-api-%EA%B3%B5%ED%86%B5-%EA%B0%80%EC%9D%B4%EB%93%9C)**<br/><br/> 
 
-**■ KT 믿:음 LETS란 무엇인가요?**  
+#### ■ KT 믿:음 LETS란 무엇인가요?    
 믿:음을 활용하여 개발을 지원하는 플랫폼 입니다. LETS(Language Experiment Tool Suite)는 고객이 원하는 맞춤형 NLP 서비스 제작에 필요한 기능을 제공합니다. 엔진 개발없이 DATA만 넣어 NLU API생성하고 3rd party 맞춤형 Custom NLU API 자동구축 합니다.  
 **1) [KT 믿:음 LETS](https://aiapi.genielabs.ai/lets-kit/login/form.do)**  
 **2) 주요기능**  
