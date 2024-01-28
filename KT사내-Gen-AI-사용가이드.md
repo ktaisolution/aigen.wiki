@@ -111,7 +111,7 @@ Word cloud Word cloud Word cloud Word cloud 분포, 클래스별 데이터 분�
 **3) [사용 가이드](https://github.com/ktgenielabs/guide/wiki/LETS%20%EA%B0%80%EC%9D%B4%EB%93%9C)**  
 
 **5. 서비스 상용 배포하기**  
-**■ KT 믿:음 이용신청**  
+**■ [KT 믿:음 이용신청](D:\AI솔루션기획팀_2024\01.사내 genai 사용가이드\KT 믿:음 이용신청)**  
   
 **6. KT AI 윤리준칙**   
 **■ [AI 윤리준칙](C:\Users\10065905\AppData\Local\Microsoft\Windows\INetCache\Content.Outlook\8CEXC0TW\윤리준칙)**  
