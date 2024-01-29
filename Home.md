@@ -1,6 +1,6 @@
 # KT사내 Gen AI 사용가이드
 
-## 1. 개요
+## 1. [개요](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#1-%EA%B0%9C%EC%9A%94)
 ## 2. 기술소개
 - 초거대 AI(Large AI)란 무엇인가요?
 - KT 초거대 AI 믿:음이란 무엇인가요?
