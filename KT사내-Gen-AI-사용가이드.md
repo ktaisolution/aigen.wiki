@@ -26,7 +26,7 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 
 ### 3. 대화형 AI 사용해보기    
 **1) [KT 믿:음 Gen.AIDU portal](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#-kt-%EB%AF%BF%EC%9D%8C-genaidu-portal%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : 사용 가능 모델 GPT3.5 / GPT 4.0 /Bard /Imagen  
-**2) [KT 믿:음 Playground](#■-KT-믿음-playground란-무엇인가요)** : </strong>사용 가능 모델 7B- MTFT 모델<br/><br/>  
+**2) [KT 믿:음 Playground](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#-kt-%EB%AF%BF%EC%9D%8C-playground%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : </strong>사용 가능 모델 7B- MTFT 모델<br/><br/>  
 
 #### ■ KT 믿:음 Gen.AIDU portal이란 무엇인가요?  
 KT 임직원 전용 Chat GPT 및 Chat PDF 같은 생성형 AI 대화 인터페이스로 기업/개인 정보가 외부로 유출될 위험이 없는 안전한 생성형 AI 대화 인터페이스입니다.  
@@ -59,9 +59,9 @@ Kate에서 사용하는 사번/비번을 입력하세요.
 Playground는 KT 초거대 AI 믿:음을 사용해보고, 모델 개선에 대한 피드백을 받는 공간으로 2024년 4월 오픈 예정입니다. 조금만 기다려주세요.<br/> <br/>   
  
 ### 4. 직접 AI 개발하기     
-**1)  [Gen.AIDU Labs](#■-kt-믿음-genaidu-labs란-무엇인가요)** : 사용 가능 모델 GPT3.5       
-**2)  [KT GenieDeveloper](#■-kt-geniedeveloper란-무엇인가요)**: 사용 가능 모델 AI API      
-**3)  [KT 믿:음 LETS](#■-kt-믿음-lets란-무엇인가요)**: 사용 가능 모델 믿:음 + 파인튜닝<br/><br/>           
+**1)  [Gen.AIDU Labs](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C/_edit#-kt-%EB%AF%BF%EC%9D%8C-genaidu-labs%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : 사용 가능 모델 GPT3.5       
+**2)  [KT GenieDeveloper](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C/_edit#-kt-geniedeveloper%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94-kt-genielabs--kt-geniedeveloper)**: 사용 가능 모델 AI API      
+**3)  [KT 믿:음 LETS](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C/_edit#-kt-%EB%AF%BF%EC%9D%8C-lets%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)**: 사용 가능 모델 믿:음 + 파인튜닝<br/><br/>           
 
 #### ■ KT 믿:음 Gen.AIDU Labs란 무엇인가요?    
 KT 임직원 전용 Multi LLM 개발도구로 기업/개인 정보가 외부로 유출되거나 모델학습에 재활용될 위험이 없는 안전한 생성형 AI 개발 환경입니다. AIDU 사이트에 접속하여 Gen.AIDU Labs 프로젝트 그룹을 선택하여 사용합니다. (*승인 등록된 프로젝트 그룹 멤버만 접속 가능합니다.)    
