@@ -1,8 +1,6 @@
-**KT사내 Gen AI 사용가이드**
-
-#### 1. 개요    
+### 1. 개요    
 KT사내 임직원의 Generative AI의 쉽고 빠른 사용 및 활용도를 높이기 위해, KT 초거대AI 믿:음을 포함한 다양한 KT AI 솔루션 및 서비스의 사용가이드와 고려할 사항을 제공합니다  
-#### 2. 기술 소개   
+### 2. 기술 소개   
 **■ 초거대 AI(Large AI)란 무엇인가요?**  
 딥러닝 알고리즘 기반 대규모 데이터를 사전 학습하여 다양한 작업에 활용할 수 있는 AI 모델 입니다. 목적에 따라 별도로 데이터 수집/학습이 필요한 기존 AI의 한계점을 보완해 시간과 비용을 단축시킬 뿐만 아니라, 적은 양의 예제와 데이터만으로 더욱 복잡하고 광범위한 서비스에 활용할 수 있습니다. 생성형 AI는 챗봇, 미디어 생성, 제품 개발과 설계 등 다양한 목적을 위해 사용될 수 있습니다.  
 **■ KT 초거대 AI 믿:음이란 무엇인가요?**  
@@ -26,7 +24,7 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 |[**KT 믿:음 LTES**](https://aiapi.genielabs.ai/lets-kit/login/form.do;jsessionid=11BD406D29E693FBACB181AF6D9AA08F)|. 믿:음 기반의 개발 환경 제공|. 믿:음 7B|. 파인튜닝을 통한 데이터 정제 구축<br/>. 모델 학습/ 평가, 서비스 배포|. 지니랩스 계정사용<br/>. 외부망,외부PC 사용권장|[jonghyuck.yoon@algograp.com](mailto:jonghyuck.yoon@algograp.com)|
 |[**KT 믿:음 Studio**](https://midm.kt.com/account?returnPath=studio)|. 믿:음 B2B용 개발/상용 플랫폼|. 믿:음 7B|. 개발된 AI 솔루션 상용화 배포|. TBD (별도문의)|[genielabs@kt.com](mailto:genielabs@kt.com)|
 
-#### 3. 대화형 AI 사용해보기    
+### 3. 대화형 AI 사용해보기    
 **1) [KT 믿:음 Gen.AIDU portal](#■-kt-믿음-genaidu-portal이란-무엇인가요)** : 사용 가능 모델 GPT3.5 / GPT 4.0 /Bard /Imagen  
 **2) [KT 믿:음 Playground](#■-KT-믿음-playground란-무엇인가요)** : </strong>사용 가능 모델 7B- MTFT 모델<br/><br/>  
 
@@ -60,7 +58,7 @@ Kate에서 사용하는 사번/비번을 입력하세요.
 #### ■ KT 믿:음 Playground란 무엇인가요?    
 Playground는 KT 초거대 AI 믿:음을 사용해보고, 모델 개선에 대한 피드백을 받는 공간으로 2024년 4월 오픈 예정입니다. 조금만 기다려주세요.<br/> <br/>   
  
-#### 4. 직접 AI 개발하기     
+### 4. 직접 AI 개발하기     
 **1)  [Gen.AIDU Labs](#■-kt-믿음-genaidu-labs란-무엇인가요)** : 사용 가능 모델 GPT3.5       
 **2)  [KT GenieDeveloper](#■-kt-geniedeveloper란-무엇인가요)**: 사용 가능 모델 AI API      
 **3)  [KT 믿:음 LETS](#■-kt-믿음-lets란-무엇인가요)**: 사용 가능 모델 믿:음 + 파인튜닝<br/><br/>           
@@ -111,10 +109,10 @@ Word cloud Word cloud Word cloud Word cloud 분포, 클래스별 데이터 분�
   
 **3) [사용 가이드](https://github.com/ktgenielabs/guide/wiki/LETS%20%EA%B0%80%EC%9D%B4%EB%93%9C)**<br/><br/>  
 
-#### 5. 서비스 상용 배포하기    
+### 5. 서비스 상용 배포하기    
 **■ KT 믿:음 이용신청**<br/><br/>  
   
-#### 6. KT AI 윤리준칙     
+### 6. KT AI 윤리준칙     
 **■ AI 윤리준칙**  
 KT는 인간존엄성/ 공공성 증진이라는 기본가치 아래, 3대 추진방향과 6대 실행원칙을 준수합니다.  
 **1) 3대 추진방향**  
