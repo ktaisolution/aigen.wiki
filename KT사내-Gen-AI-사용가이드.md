@@ -112,10 +112,10 @@ Word cloud Word cloud Word cloud Word cloud 분포, 클래스별 데이터 분�
 **3) [사용 가이드](https://github.com/ktgenielabs/guide/wiki/LETS%20%EA%B0%80%EC%9D%B4%EB%93%9C)**<br/><br/>  
 
 **5. 서비스 상용 배포하기**  
-**■ [KT 믿:음 이용신청](D:\AI솔루션기획팀_2024\01.사내 genai 사용가이드\KT 믿:음 이용신청)**  
+**■ KT 믿:음 이용신청**  
   
 **6. KT AI 윤리준칙**   
-**■ [AI 윤리준칙](C:\Users\10065905\AppData\Local\Microsoft\Windows\INetCache\Content.Outlook\8CEXC0TW\윤리준칙)**  
+**■ AI 윤리준칙**  
 KT는 인간존엄성/ 공공성 증진이라는 기본가치 아래, 3대 추진방향과 6대 실행원칙을 준수합니다.  
 **1) 3대 추진방향**  
 목적성- AI는 인간의 윤택한 삶과 산업진흥에 기여하며 미래세대를 위한 방향으로 개발 및 활용됩니다.  
