@@ -2,15 +2,16 @@
 KT사내 임직원의 Generative AI의 쉽고 빠른 사용 및 활용도를 높이기 위해, KT 초거대AI 믿:음을 포함한 다양한 KT AI 솔루션 및 서비스의 사용가이드와 고려할 사항을 제공합니다.<br/><br/>
 
 # 2. 기술 소개     
-### ■ 초거대 AI(Large AI)란 무엇인가요?    
+### 초거대 AI(Large AI)란 무엇인가요?    
 딥러닝 알고리즘 기반 대규모 데이터를 사전 학습하여 다양한 작업에 활용할 수 있는 AI 모델 입니다. 목적에 따라 별도로 데이터 수집/학습이 필요한 기존 AI의 한계점을 보완해 시간과 비용을 단축시킬 뿐만 아니라, 적은 양의 예제와 데이터만으로 더욱 복잡하고 광범위한 서비스에 활용할 수 있습니다. 생성형 AI는 챗봇, 미디어 생성, 제품 개발과 설계 등 다양한 목적을 위해 사용될 수 있습니다.<br/><br/>
   
-### ■ KT 초거대 AI 믿:음이란 무엇인가요?   
-KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사전 학습하여 다양한 작업에 활용할 수 있는 AI 모델입니다. 이 모델은 고객의 생각과 감성을 이해하고, 기억하며, 공감하고 표현하기 위한 AI를 지향하고 있습니다. 믿:음은 대화형 인공지능 서비스의 한계점을 보완해 금융/공공 등 기업의 니즈에 맞는 초거대 AI 서비스를 제공합니다.   
+### KT 초거대 AI 믿:음이란 무엇인가요?   
+KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사전 학습하여 다양한 작업에 활용할 수 있는 AI 모델입니다. 이 모델은 고객의 생각과 감성을 이해하고, 기억하며, 공감하고 표현하기 위한 AI를 지향하고 있습니다. 믿:음은 대화형 인공지능 서비스의 한계점을 보완해 금융/공공 등 기업의 니즈에 맞는 초거대 AI 서비스를 제공합니다.<br/>
+   
 **1)    [KT 믿:음 기술의 특장점은 무엇인가요?](https://genielabs.ai/midm/about)**  
 **2)	[KT 믿:음 소개자료가 있나요?](https://genielabs.ai/board/dtl?boardSeq=4&postSeq=330)**<br/><br/>
   
-### ■ KT AI 확산 지원 플랫폼   
+### KT AI 확산 지원 플랫폼   
 **1) 대화형 플랫폼 2종**  
 
 |플랫폼|설명|모델 종류|활용|비고/운영정책|문의 / 연락처|
@@ -33,7 +34,7 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 **1) [KT 믿:음 Gen.AIDU portal](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#-kt-%EB%AF%BF%EC%9D%8C-genaidu-portal%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : **사용 가능 모델 GPT3.5 / GPT 4.0 /Bard /Imagen**  
 **2) [KT 믿:음 Playground](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#-kt-%EB%AF%BF%EC%9D%8C-playground%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : **사용 가능 모델 7B- MTFT 모델<br/><br/>**  
 
-### ■ KT 믿:음 Gen.AIDU portal이란 무엇인가요?  
+### KT 믿:음 Gen.AIDU portal이란 무엇인가요?  
 KT 임직원 전용 Chat GPT 및 Chat PDF 같은 생성형 AI 대화 인터페이스로 기업/개인 정보가 외부로 유출될 위험이 없는 안전한 생성형 AI 대화 인터페이스입니다.<br/>
   
 **1) [KT 믿:음 Gen.AIDU portal](https://genai.kt.co.kr/gen-ai/new)**<br/>
@@ -62,7 +63,7 @@ Kate에서 사용하는 사번/비번을 입력하세요.
 . 모델선택: GPT4.0, GPT3.5, Band, Image Gen 중 하나를 선택하세요.  
 . 대화입력: 채팅창을 통해 질문하고 답변을 확인하세요.<br/><br/>  
 
-### ■ KT 믿:음 Playground란 무엇인가요?    
+### KT 믿:음 Playground란 무엇인가요?    
 Playground는 KT 초거대 AI 믿:음을 사용해보고, 모델 개선에 대한 피드백을 받는 공간으로 2024년 4월 오픈 예정입니다. 조금만 기다려주세요.<br/> <br/>   
  
 # 4. 직접 AI 개발하기     
@@ -70,7 +71,7 @@ Playground는 KT 초거대 AI 믿:음을 사용해보고, 모델 개선에 대�
 **2)  [KT GenieDeveloper](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#-kt-geniedeveloper%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94-kt-genielabs--kt-geniedeveloper)**: **사용 가능 모델 AI API**      
 **3)  [KT 믿:음 LETS](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#-kt-%EB%AF%BF%EC%9D%8C-lets%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)**: **사용 가능 모델 믿:음 + 파인튜닝<br/><br/>**           
 
-### ■ KT 믿:음 Gen.AIDU Labs란 무엇인가요?    
+### KT 믿:음 Gen.AIDU Labs란 무엇인가요?    
 KT 임직원 전용 Multi LLM 개발도구로 기업/개인 정보가 외부로 유출되거나 모델학습에 재활용될 위험이 없는 안전한 생성형 AI 개발 환경입니다. AIDU 사이트에 접속하여 Gen.AIDU Labs 프로젝트 그룹을 선택하여 사용합니다. (*승인 등록된 프로젝트 그룹 멤버만 접속 가능합니다.)<br/>
     
 **1) [KT 믿:음 Gen.AIDU Labs](https://kt-aoai-apim.developer.azure-api.net/)**<br/>
@@ -95,7 +96,7 @@ Entry (1개월), Basic (3개월), Special (6개월) 신청하신 등급에따라
   
 **5) [사용 가이드](https://aidu.kt.co.kr/genai_manual/index.html)**<br/><br/>
 
-### ■ KT GenieDeveloper란 무엇인가요? (KT GenieLabs > KT GenieDeveloper)  
+### KT GenieDeveloper란 무엇인가요? (KT GenieLabs > KT GenieDeveloper)  
 Voice AI(음성) , NLP AI (자연어처리), Vision AI(이미지,영상처리),Industry AI(산업용), Network AI(운용관련)를 API로 서비스 합니다. AI 모델 및 솔루션을 개발하기 위한 API, Data, Developer Console 메뉴들이 있으며 직관적인 콘텐츠 조회/사용이 가능합니다.<br/>
   
 **1) [KT GenieDeveloper](https://genielabs.ai/developer/main)**<br/>
@@ -107,7 +108,7 @@ Voice AI(음성) , NLP AI (자연어처리), Vision AI(이미지,영상처리),I
   
 **3) [AI API 공통 개발가이드](https://github.com/ktgenielabs/guide/wiki#ai-api-%EA%B3%B5%ED%86%B5-%EA%B0%80%EC%9D%B4%EB%93%9C)**<br/><br/> 
 
-### ■ KT 믿:음 LETS란 무엇인가요?      
+### KT 믿:음 LETS란 무엇인가요?      
 믿:음을 활용하여 개발을 지원하는 플랫폼 입니다. LETS(Language Experiment Tool Suite)는 고객이 원하는 맞춤형 NLP 서비스 제작에 필요한 기능을 제공합니다. 엔진 개발없이 DATA만 넣어 NLU API생성하고 3rd party 맞춤형 Custom NLU API 자동구축 합니다.<br/>
     
 **1) [KT 믿:음 LETS](https://aiapi.genielabs.ai/lets-kit/login/form.do)**<br/>    
@@ -123,10 +124,10 @@ Word cloud Word cloud Word cloud Word cloud 분포, 클래스별 데이터 분�
 **3) [사용 가이드](https://github.com/ktgenielabs/guide/wiki/LETS%20%EA%B0%80%EC%9D%B4%EB%93%9C)**<br/><br/>  
 
 # 5. 서비스 상용 배포하기    
-**■ [KT 믿:음 이용신청](https://midm.kt.com/portal/waitlist)**<br/><br/>  
+** [KT 믿:음 이용신청](https://midm.kt.com/portal/waitlist)**<br/><br/>  
   
 # 6. KT AI 윤리준칙       
-**■ [AI 윤리준칙](https://midm.kt.com/portal/aiRules)**  
+** [AI 윤리준칙](https://midm.kt.com/portal/aiRules)**  
 KT는 인간존엄성/ 공공성 증진이라는 기본가치 아래, 3대 추진방향과 6대 실행원칙을 준수합니다.<br/>
   
 **1) 3대 추진방향**  
