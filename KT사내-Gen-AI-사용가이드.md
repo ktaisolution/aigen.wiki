@@ -39,8 +39,6 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 
 ### KT 믿:음 Gen.AIDU portal이란 무엇인가요?
 
----
-
 KT 임직원 전용 Chat GPT 및 Chat PDF 같은 생성형 AI 대화 인터페이스로 기업/개인 정보가 외부로 유출될 위험이 없는 안전한 생성형 AI 대화 인터페이스입니다.
 
 1. **[KT 믿:음 Gen.AIDU portal](https://genai.kt.co.kr/gen-ai/new)**<br/>
@@ -75,8 +73,6 @@ KT 임직원 전용 Chat GPT 및 Chat PDF 같은 생성형 AI 대화 인터페�
 
 ### KT 믿:음 Playground란 무엇인가요?
 
----
-
 Playground는 KT 초거대 AI 믿:음을 사용해보고, 모델 개선에 대한 피드백을 받는 공간으로 2024년 4월 오픈 예정입니다. 조금만 기다려주세요.
 
 <br/> 
@@ -88,8 +84,6 @@ Playground는 KT 초거대 AI 믿:음을 사용해보고, 모델 개선에 대�
 **3)  [KT 믿:음 LETS](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#-kt-%EB%AF%BF%EC%9D%8C-lets%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)**: **사용 가능 모델 믿:음 + 파인튜닝<br/><br/>**
 
 ### KT 믿:음 Gen.AIDU Labs란 무엇인가요?
-
----
 
 KT 임직원 전용 Multi LLM 개발도구로 기업/개인 정보가 외부로 유출되거나 모델학습에 재활용될 위험이 없는 안전한 생성형 AI 개발 환경입니다. AIDU 사이트에 접속하여 Gen.AIDU Labs 프로젝트 그룹을 선택하여 사용합니다. (*승인 등록된 프로젝트 그룹 멤버만 접속 가능합니다.)<br/>
 
@@ -117,8 +111,6 @@ KT 임직원 전용 Multi LLM 개발도구로 기업/개인 정보가 외부로 
 
 ### KT GenieDeveloper란 무엇인가요? (KT GenieLabs > KT GenieDeveloper)
 
----
-
 Voice AI(음성) , NLP AI (자연어처리), Vision AI(이미지,영상처리),Industry AI(산업용), Network AI(운용관련)를 API로 서비스 합니다. AI 모델 및 솔루션을 개발하기 위한 API, Data, Developer Console 메뉴들이 있으며 직관적인 콘텐츠 조회/사용이 가능합니다.<br/>
 
 1. **[KT GenieDeveloper](https://genielabs.ai/developer/main)**<br/>
@@ -132,7 +124,6 @@ Voice AI(음성) , NLP AI (자연어처리), Vision AI(이미지,영상처리),I
 
 ### KT 믿:음 LETS란 무엇인가요?
 
----
 
 믿:음을 활용하여 개발을 지원하는 플랫폼 입니다. LETS(Language Experiment Tool Suite)는 고객이 원하는 맞춤형 NLP 서비스 제작에 필요한 기능을 제공합니다. 엔진 개발없이 DATA만 넣어 NLU API생성하고 3rd party 맞춤형 Custom NLU API 자동구축 합니다.<br/>
 
