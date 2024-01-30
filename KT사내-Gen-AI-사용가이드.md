@@ -14,7 +14,6 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 ### KT AI 확산 지원 플랫폼   
 **1) 대화형 플랫폼 2종**  
 
-<font size="3"> </font>
 |플랫폼|설명|모델 종류|활용|비고/운영정책|문의 / 연락처|
 |:---|:---|:---|:---|:---|:---|
 |**KT GenieLabs > Playground**|. 대화형|. 7B-MTFT 모델|. KT 믿:음 체험 및 사용|. 4월 오픈예정|[FAQ](https://genielabs.ai/board/list?boardSeq=13)<br/>[genielabs@kt.com](mailto:genielabs@kt.com)|
