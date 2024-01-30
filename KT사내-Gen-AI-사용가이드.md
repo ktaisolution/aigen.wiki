@@ -34,8 +34,8 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 <br/>
 
 # 3. 대화형 AI 사용해보기
-1. **[KT 믿:음 Gen.AIDU portal](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#-kt-%EB%AF%BF%EC%9D%8C-genaidu-portal%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : **사용 가능 모델 GPT3.5 / GPT 4.0 /Bard /Imagen**
-2. **[KT 믿:음 Playground](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#-kt-%EB%AF%BF%EC%9D%8C-playground%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : **사용 가능 모델 7B- MTFT 모델<br/><br/>**
+1. **[KT 믿:음 Gen.AIDU portal](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#kt-%EB%AF%BF%EC%9D%8C-genaidu-portal%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : **사용 가능 모델 GPT3.5 / GPT 4.0 /Bard /Imagen**
+2. **[KT 믿:음 Playground](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#kt-%EB%AF%BF%EC%9D%8C-playground%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : **사용 가능 모델 7B- MTFT 모델<br/><br/>**
 
 ### KT 믿:음 Gen.AIDU portal이란 무엇인가요?
 
@@ -80,8 +80,8 @@ Playground는 KT 초거대 AI 믿:음을 사용해보고, 모델 개선에 대�
 
 # 4. 직접 AI 개발하기
 1. **[Gen.AIDU Labs](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#kt-%EB%AF%BF%EC%9D%8C-genaidu-labs%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : **사용 가능 모델 GPT3.5**       
-2. **[KT GenieDeveloper](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#-kt-geniedeveloper%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94-kt-genielabs--kt-geniedeveloper)**: **사용 가능 모델 AI API**      
-3. **[KT 믿:음 LETS](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#-kt-%EB%AF%BF%EC%9D%8C-lets%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)**: **사용 가능 모델 믿:음 + 파인튜닝<br/><br/>**
+2. **[KT GenieDeveloper](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#kt-geniedeveloper%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94-kt-genielabs--kt-geniedeveloper)**: **사용 가능 모델 AI API**      
+3. **[KT 믿:음 LETS](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#kt-%EB%AF%BF%EC%9D%8C-lets%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)**: **사용 가능 모델 믿:음 + 파인튜닝<br/><br/>**
 
 ### KT 믿:음 Gen.AIDU Labs란 무엇인가요?
 
