@@ -1,5 +1,6 @@
 # 1. 개요    
-KT사내 임직원의 Generative AI의 쉽고 빠른 사용 및 활용도를 높이기 위해, KT 초거대AI 믿:음을 포함한 다양한 KT AI 솔루션 및 서비스의 사용가이드와 고려할 사항을 제공합니다.    
+KT사내 임직원의 Generative AI의 쉽고 빠른 사용 및 활용도를 높이기 위해, KT 초거대AI 믿:음을 포함한 다양한 KT AI 솔루션 및 서비스의 사용가이드와 고려할 사항을 제공합니다.<br/><br/>
+
 # 2. 기술 소개     
 ### ■ 초거대 AI(Large AI)란 무엇인가요?    
 딥러닝 알고리즘 기반 대규모 데이터를 사전 학습하여 다양한 작업에 활용할 수 있는 AI 모델 입니다. 목적에 따라 별도로 데이터 수집/학습이 필요한 기존 AI의 한계점을 보완해 시간과 비용을 단축시킬 뿐만 아니라, 적은 양의 예제와 데이터만으로 더욱 복잡하고 광범위한 서비스에 활용할 수 있습니다. 생성형 AI는 챗봇, 미디어 생성, 제품 개발과 설계 등 다양한 목적을 위해 사용될 수 있습니다.<br/><br/>
@@ -24,7 +25,9 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 |**KT 믿:음 Gen.AIDU lab**|. AI개발 환경<br/>. Azure OpenAI 기반<br/>. KT임직원 전용|. GPT3.5|. MS Azure의 Open API 신청<br/>. [AIDU](https://aidu.kt.co.kr/main) 및 [APPDU](https://appdu.kt.co.kr/)에서 개발/연동 가능|. KT사내망에서 사용가능<br/>. 권한 승인필요|[genai@kt.com](mailto:genai@kt.com)
 |**[KT GenieLabs ><br/> KT GenieDeveloper](https://genielabs.ai/developer/main)**|. AI API 및 솔루션 개발(Developer Console)<br/>. DemoBuilder로 nocode 기반 데모제작가능(24’ 2Q)|. AI API 29종|. KT AI API 신청하여 개발에 활용<br/>. 노코드 기반 AI API를 활용한 간단한 데모 개발|. API 권한 승인필요<br/>. 사외이용가능|[FAQ](https://genielabs.ai/board/list?boardSeq=13)<br/>[genielabs@kt.com](mailto:genielabs@kt.com)|
 |[**KT 믿:음 LTES**](https://aiapi.genielabs.ai/lets-kit/login/form.do;jsessionid=11BD406D29E693FBACB181AF6D9AA08F)|. 믿:음 기반의 개발 환경 제공|. 믿:음 7B|. 파인튜닝을 통한 데이터 정제 구축<br/>. 모델 학습/ 평가, 서비스 배포|. 지니랩스 계정사용<br/>. 외부망,외부PC 사용권장|[jonghyuck.yoon@algograp.com](mailto:jonghyuck.yoon@algograp.com)|
-|[**KT 믿:음 Studio**](https://midm.kt.com/account?returnPath=studio)|. 믿:음 B2B용 개발/상용 플랫폼|. 믿:음 7B|. 개발된 AI 솔루션 상용화 배포|. TBD (별도문의)|[genielabs@kt.com](mailto:genielabs@kt.com)|
+|[**KT 믿:음 Studio**](https://midm.kt.com/account?returnPath=studio)|. 믿:음 B2B용 개발/상용 플랫폼|. 믿:음 7B|. 개발된 AI 솔루션 상용화 배포|. TBD (별도문의)|[genielabs@kt.com](mailto:genielabs@kt.com)
+
+<br/>
 
 # 3. 대화형 AI 사용해보기    
 **1) [KT 믿:음 Gen.AIDU portal](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#-kt-%EB%AF%BF%EC%9D%8C-genaidu-portal%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : **사용 가능 모델 GPT3.5 / GPT 4.0 /Bard /Imagen**  
