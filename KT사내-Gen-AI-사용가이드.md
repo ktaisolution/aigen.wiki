@@ -11,7 +11,7 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 1. **[KT 믿:음 기술의 특장점은 무엇인가요?](https://genielabs.ai/midm/about)**
 2. **[KT 믿:음 소개자료가 있나요?](https://genielabs.ai/board/dtl?boardSeq=4&postSeq=330)**<br/><br/>
 
-### KT AI 확산 지원 플랫폼
+## KT AI 확산 지원 플랫폼
 1. **대화형 플랫폼 2종**
 
 |플랫폼|설명|모델 종류|활용|비고/운영정책|문의 / 연락처|
