@@ -60,7 +60,7 @@ KT 임직원 전용 ChatGPT 및 ChatPDF 같은 생성형 AI 대화 인터페이�
 4. **사용 가이드**
 
     - **환경 세팅**  
-      브라우저에서 [https://genai.kt.co.kr](https://genai.kt.co.kr/) 에 접속하세요. (Edge 권장) 또는 kate의 GEN.AIDU 서비스 링크로 접속하세요.
+      브라우저에서 [https://genai.kt.co.kr](https://genai.kt.co.kr/) 에 접속하세요. (Edge 권장) 또는 Kate의 GEN.AIDU 서비스 링크로 접속하세요.
     - **접속하기**  
       Kate에서 사용하는 사번/비번을 입력하세요.
     - **모델을 선택하여 대화하기**
@@ -85,7 +85,7 @@ Playground는 KT 초거대 AI 믿:음을 사용해보고, 모델 개선에 대�
 
 ## KT 믿:음 Gen.AIDU Labs란 무엇인가요?
 
-KT 임직원 전용 Multi LLM 개발도구로 기업/개인 정보가 외부로 유출되거나 모델학습에 재활용될 위험이 없는 안전한 생성형 AI 개발 환경입니다. AIDU 사이트에 접속하여 Gen.AIDU Labs 프로젝트 그룹을 선택하여 사용합니다. (*승인 등록된 프로젝트 그룹 멤버만 접속 가능합니다.)<br/>
+KT 임직원 전용 Multi LLM 개발도구로 기업/개인 정보가 외부로 유출되거나 모델학습에 재활용될 위험이 없는 안전한 생성형 AI 개발 환경입니다. AIDU 사이트에 접속하여 Gen.AIDU Labs 프로젝트 그룹을 선택하여 사용합니다. (승인 등록된 프로젝트 그룹 멤버만 접속 가능합니다.)<br/>
 
 1. **[KT 믿:음 Gen.AIDU Labs](https://kt-aoai-apim.developer.azure-api.net/)**<br/>
 
