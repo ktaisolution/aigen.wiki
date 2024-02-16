@@ -25,7 +25,7 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 
 |플랫폼|설명|모델 종류|활용|비고/운영정책|문의 / 연락처|
 |:---|:---|:---|:---|:---|:---|
-|**KT 믿:음 Gen.AIDU labs**|. AI개발 환경<br/>. Azure OpenAI 기반<br/>. KT임직원 전용|. GPT3.5|. MS Azure의 Open API 신청<br/>. [AIDU](https://aidu.kt.co.kr/main) 및 [APPDU](https://appdu.kt.co.kr/)에서 개발/연동 가능|. KT사내망에서 사용가능<br/>. 권한 승인필요|[genai@kt.com](mailto:genai@kt.com)
+|**KT Gen.AIDU labs**|. AI개발 환경<br/>. Azure OpenAI 기반<br/>. KT임직원 전용|. GPT3.5|. MS Azure의 Open API 신청<br/>. [AIDU](https://aidu.kt.co.kr/main) 및 [APPDU](https://appdu.kt.co.kr/)에서 개발/연동 가능|. KT사내망에서 사용가능<br/>. 권한 승인필요|[genai@kt.com](mailto:genai@kt.com)
 |**[KT GenieLabs ><br/> KT GenieDeveloper](https://genielabs.ai/developer/main)**|. AI API 및 솔루션 개발(Developer Console)<br/>. DemoBuilder로 nocode 기반 데모제작가능(24’ 2Q)|. AI API 29종|. KT AI API 신청하여 개발에 활용<br/>. 노코드 기반 AI API를 활용한 간단한 데모 개발|. API 권한 승인필요<br/>. 사외이용가능|[FAQ](https://genielabs.ai/board/list?boardSeq=13)<br/>[genielabs@kt.com](mailto:genielabs@kt.com)|
 |[**KT 믿:음 LTES**](https://aiapi.genielabs.ai/lets-kit/login/form.do;jsessionid=11BD406D29E693FBACB181AF6D9AA08F)|. 믿:음 기반의 개발 환경 제공|. 믿:음 7B|. 파인튜닝을 통한 데이터 정제 구축<br/>. 모델 학습/ 평가, 서비스 배포|. 지니랩스 계정사용<br/>. 외부망,외부PC 사용권장|[jonghyuck.yoon@algograp.com](mailto:jonghyuck.yoon@algograp.com)|
 |[**KT 믿:음 Studio**](https://midm.kt.com/account?returnPath=studio)|. 믿:음 B2B용 개발/상용 플랫폼|. 믿:음 7B|. 개발된 AI 솔루션 상용화 배포|. TBD (별도문의)|[genielabs@kt.com](mailto:genielabs@kt.com)
@@ -34,14 +34,14 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 <br/>
 
 # 3. 대화형 AI 사용해보기
-1. **[KT 믿:음 Gen.AIDU portal](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#kt-%EB%AF%BF%EC%9D%8C-genaidu-portal%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : **사용 가능 모델 GPT3.5 / GPT 4.0 /Bard /Imagen**
+1. **[KT Gen.AIDU portal](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#kt-%EB%AF%BF%EC%9D%8C-genaidu-portal%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : **사용 가능 모델 GPT3.5 / GPT 4.0 /Bard /Imagen**
 2. **[KT 믿:음 Playground](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#kt-%EB%AF%BF%EC%9D%8C-playground%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)** : **사용 가능 모델 Mi:dm-bitext-S-7B-inst 모델<br/><br/>**
 
-## KT 믿:음 Gen.AIDU portal이란 무엇인가요?
+## KT Gen.AIDU portal이란 무엇인가요?
 
 KT 임직원 전용 ChatGPT 및 ChatPDF 같은 생성형 AI 대화 인터페이스로 기업/개인 정보가 외부로 유출될 위험이 없는 안전한 생성형 AI 대화 인터페이스입니다.
 
-1. **[KT 믿:음 Gen.AIDU portal](https://genai.kt.co.kr/gen-ai/new)**<br/>
+1. **[KT Gen.AIDU portal](https://genai.kt.co.kr/gen-ai/new)**<br/>
 
 2. **주요기능**
     - 사내 업무를 위한 다양한 질문에 신속하고 정확하게 답변합니다.
@@ -83,11 +83,11 @@ Playground는 KT 초거대 AI 믿:음을 사용해보고, 모델 개선에 대�
 2. **[KT GenieDeveloper](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#kt-geniedeveloper%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94-kt-genielabs--kt-geniedeveloper)**: **사용 가능 모델 AI API**      
 3. **[KT 믿:음 LETS](https://github.com/ktaisolution/aigen/wiki/KT%EC%82%AC%EB%82%B4-Gen-AI-%EC%82%AC%EC%9A%A9%EA%B0%80%EC%9D%B4%EB%93%9C#kt-%EB%AF%BF%EC%9D%8C-lets%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94)**: **사용 가능 모델 믿:음 + 파인튜닝<br/><br/>**
 
-## KT 믿:음 Gen.AIDU Labs란 무엇인가요?
+## KT Gen.AIDU Labs란 무엇인가요?
 
 KT 임직원 전용 Multi LLM 개발도구로 기업/개인 정보가 외부로 유출되거나 모델학습에 재활용될 위험이 없는 안전한 생성형 AI 개발 환경입니다. AIDU 사이트에 접속하여 Gen.AIDU Labs 프로젝트 그룹을 선택하여 사용합니다. (승인 등록된 프로젝트 그룹 멤버만 접속 가능합니다.)<br/>
 
-1. **[KT 믿:음 Gen.AIDU Labs](https://kt-aoai-apim.developer.azure-api.net/)**<br/>
+1. **[KT Gen.AIDU Labs](https://kt-aoai-apim.developer.azure-api.net/)**<br/>
 
 2. **주요기능**
     - Azure Open AI API를 이용해서 말 만들기를 할 수 있습니다.   
@@ -103,7 +103,7 @@ KT 임직원 전용 Multi LLM 개발도구로 기업/개인 정보가 외부로 
 
 4. **안내**  
    Gen AI 사무국에 신청한 상품등급에 따라 키의 사용 기간이 제한됩니다.  
-   Entry (1개월), Basic (3개월), Special (6개월) 신청하신 등급에 따라 GEN.AIDU Labs에서만 사용하실 키가 발급/유지됩니다. 기간만료시 재신청하세요.  
+   Entry (1개월), Basic (3개월), Special (6개월) 신청하신 등급에 따라 GEN.AIDU Labs에서만 사용하실 키가 발급/유지됩니다. 기간만료시 재신청 하세요.  
    (to GEN.AI사무국: [genai@kt.com](mailto:genai@kt.com))<br/>
 
 
