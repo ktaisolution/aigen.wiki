@@ -27,7 +27,7 @@ KT의 초거대 AI 모델인 &#39;믿:음&rsquo;은 대규모 데이터를 사�
 |:---|:---|:---|:---|:---|:---|
 |**KT Gen.AIDU labs**|. AI개발 환경<br/>. Azure OpenAI 기반<br/>. KT임직원 전용|. GPT3.5|. MS Azure의 Open API 신청<br/>. [AIDU](https://aidu.kt.co.kr/main) 및 [APPDU](https://appdu.kt.co.kr/)에서 개발/연동 가능|. KT사내망에서 사용가능<br/>. 권한 승인필요|[genai@kt.com](mailto:genai@kt.com)
 |**[KT GenieLabs ><br/> KT GenieDeveloper](https://genielabs.ai/developer/main)**|. AI API 및 솔루션 개발(Developer Console)<br/>. DemoBuilder로 nocode 기반 데모제작가능(24’ 2Q)|. AI API 29종|. KT AI API 신청하여 개발에 활용<br/>. 노코드 기반 AI API를 활용한 간단한 데모 개발|. API 권한 승인필요<br/>. 사외이용가능|[FAQ](https://genielabs.ai/board/list?boardSeq=13)<br/>[genielabs@kt.com](mailto:genielabs@kt.com)|
-|[**KT 믿:음 LTES**](https://aiapi.genielabs.ai/lets-kit/login/form.do;jsessionid=11BD406D29E693FBACB181AF6D9AA08F)|. 믿:음 기반의 개발 환경 제공|. 믿:음 7B|. 파인튜닝을 통한 데이터 정제 구축<br/>. 모델 학습/ 평가, 서비스 배포|. 지니랩스 계정사용<br/>. 외부망,외부PC 사용권장|[jonghyuck.yoon@algograp.com](mailto:jonghyuck.yoon@algograp.com)|
+|[**KT 믿:음 LETS**](https://aiapi.genielabs.ai/lets-kit/login/form.do;jsessionid=11BD406D29E693FBACB181AF6D9AA08F)|. 믿:음 기반의 개발 환경 제공|. 믿:음 7B|. 파인튜닝을 통한 데이터 정제 구축<br/>. 모델 학습/ 평가, 서비스 배포|. 지니랩스 계정사용<br/>. 외부망,외부PC 사용권장|[jonghyuck.yoon@algograp.com](mailto:jonghyuck.yoon@algograp.com)|
 |[**KT 믿:음 Studio**](https://midm.kt.com/account?returnPath=studio)|. 믿:음 B2B용 개발/상용 플랫폼|. 믿:음 7B|. 개발된 AI 솔루션 상용화 배포|. TBD (별도문의)|[genielabs@kt.com](mailto:genielabs@kt.com)
 
 <br/>
